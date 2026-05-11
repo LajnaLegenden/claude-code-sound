@@ -1,0 +1,25 @@
+{
+  "name": "input-sound",
+  "description": "Plays a sound when Claude is waiting for your input.",
+  "version": "0.1.0",
+  "userConfig": {
+    "sound": {
+      "type": "string",
+      "title": "Bundled sound",
+      "description": "Bundled sound name: bell, chime, ding, pop, or blip.",
+      "default": "bell"
+    },
+    "custom_sound_file": {
+      "type": "file",
+      "title": "Custom sound file (optional)",
+      "description": "Absolute path to a .wav/.mp3/.aiff file. Overrides 'sound' when set.",
+      "required": false
+    },
+    "enabled": {
+      "type": "boolean",
+      "title": "Enabled",
+      "description": "Toggle sound on/off without uninstalling.",
+      "default": true
+    }
+  }
+}

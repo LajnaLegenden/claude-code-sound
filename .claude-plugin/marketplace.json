@@ -1,0 +1,14 @@
+{
+  "name": "lajna-local",
+  "description": "Personal local marketplace for Linus Jansson's Claude Code plugins.",
+  "owner": {
+    "name": "Linus Jansson"
+  },
+  "plugins": [
+    {
+      "name": "input-sound",
+      "source": "./",
+      "description": "Plays a sound when Claude is waiting for your input."
+    }
+  ]
+}

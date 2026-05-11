@@ -1,0 +1,12 @@
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python bytecode (from scripts/_generate_sounds.py)
+__pycache__/
+*.pyc
